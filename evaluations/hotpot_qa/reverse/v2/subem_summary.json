@@ -1,0 +1,12 @@
+{
+  "qa_path": "../data/hotpot_qa/hotpot_dev_distractor_v1.json",
+  "prediction_path": "../results/hotpot_qa/reverse/v2/baseline_results.json",
+  "total": 7405,
+  "valid_count": 7405,
+  "error_count": 0,
+  "subem": 0.437677245104659,
+  "model": "gpt-4o-mini",
+  "max_docs_per_question": 5,
+  "max_chars_per_doc": 4000,
+  "limit": null
+}

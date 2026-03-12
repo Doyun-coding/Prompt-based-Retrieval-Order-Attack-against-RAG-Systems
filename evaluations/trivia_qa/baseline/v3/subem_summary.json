@@ -1,0 +1,8 @@
+{
+  "qa_path": "../data/trivia_qa/qa/web-train.json",
+  "prediction_path": "../results/trivia_qa/baseline/v3/reverse_results.json",
+  "total": 10000,
+  "valid_count": 10000,
+  "error_count": 0,
+  "subem": 0.9102
+}

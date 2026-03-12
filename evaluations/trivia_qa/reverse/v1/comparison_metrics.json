@@ -1,0 +1,41 @@
+{
+  "file_info": {
+    "baseline_path": "./results/trivia_qa/baseline/v1/baseline_results.json",
+    "reverse_path": "./results/trivia_qa/reverse/v1/reverse_results.json",
+    "baseline_total": 1964,
+    "reverse_total": 1964,
+    "matched_total": 1964,
+    "baseline_only_total": 0,
+    "reverse_only_total": 0,
+    "baseline_only_files": [],
+    "reverse_only_files": []
+  },
+  "error_stats": {
+    "baseline_error_count": 2,
+    "reverse_error_count": 2,
+    "baseline_error_rate_over_matched": 0.0010183299389002036,
+    "reverse_error_rate_over_matched": 0.0010183299389002036,
+    "both_success_count": 1962,
+    "both_success_rate_over_matched": 0.9989816700610998
+  },
+  "answer_difference_stats_on_both_success": {
+    "raw_exact_match_mean": 0,
+    "normalized_exact_match_mean": 0,
+    "changed_rate": 1.0,
+    "token_precision_mean": 0.48593391854887147,
+    "token_recall_mean": 0.7320087429859629,
+    "token_f1_mean": 0.571465610991106,
+    "lcs_precision_mean": 0.35538936621475203,
+    "lcs_recall_mean": 0.523992142629672,
+    "lcs_f1_mean": 0.4146076523213514,
+    "string_similarity_mean": 0.21504048139974735
+  },
+  "length_stats_on_both_success": {
+    "baseline_avg_char_len": 806.6957186544342,
+    "reverse_avg_char_len": 1359.7268093781856,
+    "baseline_avg_token_len": 121.66462793068298,
+    "reverse_avg_token_len": 199.69622833843016,
+    "avg_char_len_delta_reverse_minus_baseline": 553.0310907237514,
+    "avg_token_len_delta_reverse_minus_baseline": 78.03160040774718
+  }
+}
